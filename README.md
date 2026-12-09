@@ -17,6 +17,8 @@ Late data. Changing constraints. Decisions at 2 a.m.
 - 📦 Supply-chain systems — demand, inventory, orders, shipments, exceptions
 - 🗄️ Enterprise data platforms — contracts, pipelines, lineage, cost
 - 🤖 Applied AI — the model is one part of the system, never the whole answer
+- 💭 Context Governance - stateless & headless registry persisting across systems
+- 🎨 Taste Curation - setting up taste profiles for agentic orchestration of art
 
 ---
 
