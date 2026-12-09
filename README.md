@@ -54,6 +54,14 @@ What memory earns space in the context window?
 
 The OS layer for my personal inference grid — context, tools, and agents packed by value density, not by habit.
 
+### Context & Memory Governance
+
+How agents remember, forget, and stay accountable to what they know.
+
+### Attention Mechanics
+
+Designing systems that protect focus instead of harvesting it.
+
 ---
 
 ## 🧵 The Fabric
