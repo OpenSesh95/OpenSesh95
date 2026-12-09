@@ -1,0 +1,11 @@
+{
+  "generated_for": "showcase-example",
+  "nodes": [
+    {"name": "node-alpha", "role": "host", "domain": "alpha.example.invalid", "shelves": ["fabric/01-networking", "fabric/06-hosting-serving"]},
+    {"name": "node-beta", "role": "storage", "domain": "beta.example.invalid", "shelves": ["fabric/04-storage-backup"]}
+  ],
+  "services": [
+    {"name": "health-board", "audience": "household", "shelf": "fabric/03-observability", "heartbeat_seconds": 60},
+    {"name": "library-catalog", "audience": "household", "shelf": "estate/02-media-library", "heartbeat_seconds": 300}
+  ]
+}
