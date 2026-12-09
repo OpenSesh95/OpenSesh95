@@ -1,29 +1,40 @@
 # Saurabh Seshabhattar
 
-**Sr. Solutions Architect · Data Platforms · Supply Chain · Forward Deployed AI**
+🎯 **TL;DR — Sr. Solutions Architect. Supply chain, data platforms, forward-deployed AI. A supply chain is a sensing problem before it is a planning problem.**
 
-A supply chain is a sensing problem before it is a planning problem.
+🧭 **Where I work**
+- Supply-chain systems that have to survive real operators, late data, and changing constraints
+- Enterprise data platforms: contracts, pipelines, identity, lineage, cost
+- Applied AI where the model is one part of the system, not the whole answer
 
-I build data and AI systems for operational problems where the model is only one part of the answer. My work sits at the intersection of supply chain, enterprise data platforms, and applied AI — turning fragmented signals from planning, procurement, logistics, inventory, and external risk into decisions people can act on.
+🏗️ **What I'm building**
+- **Supply Chain Control Tower** — demand, supply, inventory, orders, shipments, and exceptions in one operational picture, drill-down to root cause
+- **Agentic Systems** — investigation, reconciliation, document understanding, exception handling, with audit trails and human approval where the decision matters
+- **Signals & Telemetry** — freshness, quality, drift, latency, cost, and outcomes treated as product requirements
+- **Dragnet Earth** — OSINT for supply-chain risk: ports, weather, geopolitics, sanctions, labor, disruption, mapped back to suppliers, lanes, and facilities
 
-As a solutions architect, I care less about isolated demos and more about the full path to production: source systems, data contracts, pipelines, identity, observability, evaluation, cost, failure modes, and the human workflow around the system. Forward deployed work has taught me that architecture succeeds when it survives contact with real operators, incomplete data, and changing constraints.
+🧵 **How I got here**
+- I started close to physical operations, where a bad number becomes a missed shipment, not a dashboard footnote
+- That pulled me into data platforms: if the signal is late, dirty, or unowned, the decision built on it is fiction
+- AI came next, for the same reason. The useful question is never "can the model answer?" It is "can an operator trust this at 2 a.m.?"
 
-### Flagship work
+🛠️ **How I build**
+- Source systems and data contracts first, demos last
+- Observability, evaluation, and failure modes designed in, not bolted on
+- Human approval where money, safety, or a customer commitment is on the line
+- Cost printed next to capability, every time
 
-**Supply Chain Control Tower** — A decision layer for supply-chain visibility: demand, supply, inventory, orders, shipments, and exceptions brought into one operational picture, with drill-down from executive signal to root cause.
+🏠 **The Fabric**
+- Outside client work I run a private, self-hosted estate: compute, storage, automation, observability, and a private source-control layer, **Blackbox**
+- It is my lab for inference, agents, and resilient personal infrastructure
+- What gets proven there gets distilled and published here. The rest stays home
 
-**Agentic Systems** — Practical agent workflows for investigation, reconciliation, document understanding, and exception handling, designed with guardrails, audit trails, and human approval where the decision matters.
+🔭 **Interests**
+- Supply chains as complex systems
+- OSINT as an early-warning layer
+- Agents that do useful work under supervision
+- Self-hosted infrastructure with cloud discipline
 
-**Signals & Telemetry** — Instrumentation for data and AI systems: freshness, quality, lineage, drift, latency, cost, and outcome signals treated as first-class product requirements, not afterthoughts.
-
-**Dragnet Earth OSINT** — Open-source intelligence for supply-chain risk: ports, weather, geopolitics, infrastructure, sanctions, labor, and disruption signals mapped back to suppliers, lanes, facilities, and exposure.
-
-### The Fabric
-
-Outside client work, I run a private, self-hosted estate I call **the Fabric** — compute, storage, automation, observability, and a private source-control layer, **Blackbox**, for experiments that need to stay close to home. It is my lab for inference, agents, data pipelines, and resilient personal infrastructure: small enough to understand end to end, serious enough to teach real operational lessons.
-
-### What I explore
-
-Supply chains as complex systems. Data platforms that earn trust. Agents that do useful work under supervision. OSINT as an early-warning layer. Self-hosted infrastructure with cloud discipline.
-
-I am interested in problems where architecture, data, and operations meet — and where a well-built system makes a complicated decision feel obvious.
+📬 **Contact**
+- [LinkedIn](https://www.linkedin.com/in/saurabhsesh)
+- [X](https://x.com/seshstack)
