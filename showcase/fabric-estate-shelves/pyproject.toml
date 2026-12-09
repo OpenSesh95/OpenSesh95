@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fabric-estate-shelves"
+version = "0.1.0"
+description = "Catalog and sanitization scanner for a sanitized fabric/estate showcase"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+fabric-estate-shelves = "fabric_estate_shelves.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
