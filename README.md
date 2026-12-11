@@ -6,6 +6,8 @@ A supply chain is a sensing problem before it is a planning problem.
 
 If the signal is late, dirty, or unowned, the decision built on it is fiction.
 
+I build the same sensing layer for everything else I run: data platforms, agents that coordinate, and a personal inference grid at home — so the operator at 2 a.m. is working from truth, not a dashboard.
+
 ---
 
 ## 🧭 What I do
@@ -18,6 +20,8 @@ Late data. Changing constraints. Decisions at 2 a.m.
 - 🗄️ Enterprise data platforms — contracts, pipelines, lineage, cost
 - 🤖 Applied AI — the model is one part of the system, never the whole answer
 - 💭 Context Governance - stateless & headless registry persisting across systems
+- 🤝 A2A comms protocols — agent-to-agent messaging, coordination bus, and provenance
+- 🧠 Personal inference grid — context, memory, and model routing for one operator
 - 🎨 Taste Curation - setting up taste profiles for agentic orchestration of art
 
 ---
@@ -56,6 +60,12 @@ What memory earns space in the context window?
 
 The OS layer for my personal inference grid — context, tools, and agents packed by value density, not by habit.
 
+### 🎨 Taste Curation
+
+What is worth keeping, and why?
+
+A taste profile for agentic orchestration of art, music, image, and text — curation as a system, not a mood board.
+
 ---
 
 ## 🧵 The Fabric
@@ -72,6 +82,7 @@ It is organized by function, not by vendor. New projects land as folders on the 
 - 💾 Storage & backup — where bytes live, and how they come back
 - ⚙️ Automation — what runs itself, and what must ask first
 - 🏠 Hosting & serving — how services reach their audience
+- 🎨 Taste curation — how art, music, image, and text are profiled and served
 
 Diagrams, decision records, and small runnable slices carry the detail. Prose alone does not.
 
@@ -85,12 +96,45 @@ Same rule: functional shelves, scalable folders, literature plus working example
 
 - 📚 Knowledge — how what I know is captured and retrieved
 - 🎬 Media library — how a personal library is cataloged and served
+- 🎨 Taste curation — taste profiles that guide what is kept, surfaced, and made
 - 🏠 Home operations — how the household runs on rails
 - 🔁 Personal automation — which routines run themselves, which stay human
 - 🧾 Governance — how decisions are recorded and revisited
 - 💸 Finance operations — how costs are watched without leaking accounts
 
 The Fabric is the machine. The Estate is what the machine serves.
+
+---
+
+## 🧬 The Ontology — BIOS to Frontier
+
+🎯 **TL;DR — One system, every layer, with guardrails and receipts.**
+
+- 🔧 **Hardware / firmware** — home server, Mac, phone, external SSD
+- 🐚 **Shell / daemons** — bash, launchd, systemd, cron, timers
+- 📦 **Self-hosted services** — files, code registry, monitoring, DNS, search
+- 🔌 **APIs / queues** — GitHub, Cloudflare, Gmail/Drive, message queues
+- ⚡ **Edge automation** — Shortcuts, Apps Script, Workers, ETL, browser automation
+- 🚚 **Data transport** — mail, files, notes, manifests, mirrors, logs
+- 🖥️ **Web UI** — dashboards, file browser, system map
+- 🧠 **Frontier models** — Muse, Claude, Gemini, Grok, OpenAI
+- 🐝 **Agent swarms** — multi-agent coordination, independent verification, cost ceilings
+
+### 🧪 Five production proofs
+
+| Use case | Proof |
+|---|---|
+| Knowledge capture | 94/94 records landed, hash-verified, current watermark |
+| Cold backup + restore | 12/12 hash verify, timed restore drill, thermal envelope |
+| Passive job pipeline | 35/week cap, $70–$150/hr floor, funnel published |
+| Inbox triage + opt-out | 82 → 0 undecided, 0 duplicate opt-outs |
+| Public edge intake | $0/month, 15-min poller, dead-man alert <45 min |
+
+### 🛡️ Rules
+
+- API-first where deterministic; Navigator only for UI-only/account/profile work.
+- No flip without MITYA verifier ≠ builder, Blackbox record, registry row, and rollback.
+- Blackbox holds production code. GitHub holds receipts and runnable slices.
 
 ---
 
@@ -122,3 +166,8 @@ It is “can an operator trust this at 2 a.m.?”
 
 - [LinkedIn](https://www.linkedin.com/in/saurabhsesh)
 - [X](https://x.com/seshstack)
+- [Substack](https://saurabhseshabhattar.substack.com)
+- [Bluesky](https://bsky.app/profile/seshstack.bsky.social)
+- [Website](https://seshstack.com)
+- [Hugging Face](https://huggingface.co/seshbee)
+- [Threads](https://www.threads.com/@seshb95)
