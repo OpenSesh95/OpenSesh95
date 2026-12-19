@@ -2,172 +2,140 @@
 
 🎯 **TL;DR — Senior Solutions Architect. Supply chain, data platforms, applied AI.**
 
-A supply chain is a sensing problem before it is a planning problem.
+A supply chain is a sensing problem before it is a planning problem. Late, dirty, or unowned signal makes every decision built on it fiction.
 
-If the signal is late, dirty, or unowned, the decision built on it is fiction.
-
-I build the same sensing layer for everything else I run: data platforms, agents that coordinate, and a personal inference grid at home — so the operator at 2 a.m. is working from truth, not a dashboard.
+I build that sensing layer everywhere: data platforms, coordinating agents, simulated worlds, a personal inference grid — so the operator at 2 a.m. works from truth, not a dashboard.
 
 ---
 
 ## 🧭 What I do
 
-I design systems that have to survive real operators.
+Systems that survive real operators: late data, shifting constraints, 2 a.m. decisions.
 
-Late data. Changing constraints. Decisions at 2 a.m.
-
-- 📦 Supply-chain systems — demand, inventory, orders, shipments, exceptions
-- 🗄️ Enterprise data platforms — contracts, pipelines, lineage, cost
-- 🤖 Applied AI — the model is one part of the system, never the whole answer
-- 💭 Context Governance - stateless & headless registry persisting across systems
-- 🤝 A2A comms protocols — agent-to-agent messaging, coordination bus, and provenance
-- 🧠 Personal inference grid — context, memory, and model routing for one operator
-- 🎨 Taste Curation - setting up taste profiles for agentic orchestration of art
+- 📦 **Supply-chain systems** — demand, inventory, orders, shipments, exceptions
+- 🗄️ **Enterprise data platforms** — contracts, pipelines, lineage, cost
+- 🤖 **Applied AI** — the model is one part of the system, never the whole answer
+- 📡 **Signals & telemetry** — freshness, quality, drift, latency, cost
+- 🌍 **Simulated worlds** — synthetic environments that stress-test agents and policies
+- 🧠 **Personal inference grid** — context, memory, model routing for one operator
+- 🎨 **Taste curation** — profiles that guide what is kept, surfaced, made
 
 ---
 
-## 🚀 Flagship projects
+## 📦 Supply Chain
 
-Standalone builds. Each one answers a single hard question.
+*Which SKUs stock out before replenishment could land?*
 
-### 📦 Supply Chain Control Tower
+Demand, supply, inventory, and exceptions in one operational picture — drill-down to root cause, not just a red dashboard.
 
-Which SKUs stock out before replenishment could land?
-
-Demand, supply, inventory, and exceptions in one operational picture — with drill-down to root cause, not just a red dashboard.
-
-### 🤖 Agentic Systems
-
-What may an agent run alone, and what waits for a human?
-
-Investigation, reconciliation, and exception handling with audit trails. Approval gates sit outside the model.
-
-### 📡 Signals & Telemetry
-
-Is this stream clean, gapped, or spiking?
-
-Freshness, quality, drift, latency, and cost treated as product requirements — not afterthoughts.
-
-### 🌍 Dragnet Earth
-
-Which reports corroborate the same disruption?
-
-Ports, weather, geopolitics, sanctions, and labor signals, mapped back to suppliers, lanes, and facilities.
-
-### 🧠 Cortex
-
-What memory earns space in the context window?
-
-The OS layer for my personal inference grid — context, tools, and agents packed by value density, not by habit.
-
-### 🎨 Taste Curation
-
-What is worth keeping, and why?
-
-A taste profile for agentic orchestration of art, music, image, and text — curation as a system, not a mood board.
+- 🗼 **Control tower** — stockout risk, exception triage, replenishment timing
+- 🌩️ **Disruption mapping** — ports, weather, geopolitics, labor signals tied to suppliers, lanes, facilities
+- 📜 **Contracts first** — source systems and data quality before any model
 
 ---
 
-## 🧵 The Fabric
+## 📡 Signals
 
-My private, self-hosted infrastructure layer.
+*Is this stream clean, gapped, or spiking?*
 
-Compute, storage, networking, observability, automation — run with cloud discipline, owned end to end.
+Freshness, quality, drift, latency, and cost are product requirements. A signal nobody owns is a rumor with a timestamp.
 
-It is organized by function, not by vendor. New projects land as folders on the right shelf.
-
-- 🌐 Networking — how nodes reach each other safely
-- 🔐 Identity & access — who may act, and how that is proven
-- 📈 Observability — how I know it is healthy
-- 💾 Storage & backup — where bytes live, and how they come back
-- ⚙️ Automation — what runs itself, and what must ask first
-- 🏠 Hosting & serving — how services reach their audience
-- 🎨 Taste curation — how art, music, image, and text are profiled and served
-
-Diagrams, decision records, and small runnable slices carry the detail. Prose alone does not.
+- 💓 **Stream health** — gaps, spikes, schema drift, silent failures
+- 🔀 **Corroboration** — independent reports scored against the same event
+- 🧾 **Receipts** — every alert traceable to the data that fired it
 
 ---
 
-## 🏡 The Estate
+## 🤖 Agentic Systems
 
-The life-operations layer that runs on the Fabric.
+*What may an agent run alone, and what waits for a human?*
 
-Same rule: functional shelves, scalable folders, literature plus working examples.
+Investigation, reconciliation, and exception handling with audit trails. Approval gates sit outside the model; the verifier is never the builder.
 
-- 📚 Knowledge — how what I know is captured and retrieved
-- 🎬 Media library — how a personal library is cataloged and served
-- 🎨 Taste curation — taste profiles that guide what is kept, surfaced, and made
-- 🏠 Home operations — how the household runs on rails
-- 🔁 Personal automation — which routines run themselves, which stay human
-- 🧾 Governance — how decisions are recorded and revisited
-- 💸 Finance operations — how costs are watched without leaking accounts
-
-The Fabric is the machine. The Estate is what the machine serves.
+- 🚦 **Gated dispatch** — approval, cost ceilings, fail-closed execution
+- 🤝 **Agent coordination** — handoffs without losing provenance; receipts for every claim crossing a boundary
+- 💭 **Context governance** — what memory earns window space; packed by value density, not habit
+- 🚌 **Coordination bus** — agent-to-agent messaging with typed outcomes
 
 ---
 
-## 🧬 The Ontology — BIOS to Frontier
+## 🌍 Simulated Worlds
 
-🎯 **TL;DR — One system, every layer, with guardrails and receipts.**
+*What breaks first when the world stops behaving?*
 
-- 🔧 **Hardware / firmware** — home server, Mac, phone, external SSD
-- 🐚 **Shell / daemons** — bash, launchd, systemd, cron, timers
+Synthetic environments where agents, policies, and supply chains fail safely before production. A simulation earns trust by predicting, not by looking plausible; a world that cannot be falsified is a screensaver.
+
+- 🏭 **Operations worlds** — demand shocks, lead-time drift, port closures, exception storms
+- 🤖 **Agent worlds** — tool use, coordination, approval gates under adversarial conditions
+- 🎮 **Gaming worlds** — economies, matchmaking, player behavior as testable systems
+- 🐉 **Fantasy worlds** — consistent lore, factions, consequences an agent must reason inside
+- 🚀 **Sci-fi worlds** — fleets, colonies, resource constraints at inhuman scale
+- 🧪 **Frozen evaluation sets** — the test does not move when the model does; golden traces carry outcomes
+
+Failure first: find the break in simulation, not in production.
+
+---
+
+## 🎨 Taste Curation
+
+*What is worth keeping, and why?*
+
+Taste profiles for art, music, image, and text — curation as a system, not a mood board.
+
+- 🖼️ **Profiles, not piles** — explicit criteria for keep, surface, make
+- 🔍 **Reasons attached** — every kept item carries why it earned its place
+
+---
+
+## 🏗️ Private Infrastructure
+
+A self-hosted layer run with cloud discipline, owned end to end, organized by function rather than vendor.
+
+- 🌐 **Networking & identity** — how nodes reach each other, who may act, how it is proven
+- 📈 **Observability** — know it is healthy before it fails loudly
+- 💾 **Storage & backup** — where bytes live, how they come back, restore drills included
+- ⚙️ **Automation** — what runs itself, what must ask first
+- 📚 **Knowledge & media** — capture, retrieval, cataloging, serving
+
+The machine serves the life around it: home operations, personal automation, finance watching, decisions recorded to be revisited.
+
+---
+
+## 🧬 How It Stacks
+
+- 🔧 **Hardware** — home server, laptop, phone, external storage
+- 🐚 **Shell & daemons** — scripts, schedulers, timers
 - 📦 **Self-hosted services** — files, code registry, monitoring, DNS, search
-- 🔌 **APIs / queues** — GitHub, Cloudflare, Gmail/Drive, message queues
-- ⚡ **Edge automation** — Shortcuts, Apps Script, Workers, ETL, browser automation
-- 🚚 **Data transport** — mail, files, notes, manifests, mirrors, logs
-- 🖥️ **Web UI** — dashboards, file browser, system map
-- 🧠 **Frontier models** — Muse, Claude, Gemini, Grok, OpenAI
-- 🐝 **Agent swarms** — multi-agent coordination, independent verification, cost ceilings
-
-### 🧪 Five production proofs
-
-| Use case | Proof |
-|---|---|
-| Knowledge capture | 94/94 records landed, hash-verified, current watermark |
-| Cold backup + restore | 12/12 hash verify, timed restore drill, thermal envelope |
-| Passive job pipeline | 35/week cap, $70–$150/hr floor, funnel published |
-| Inbox triage + opt-out | 82 → 0 undecided, 0 duplicate opt-outs |
-| Public edge intake | $0/month, 15-min poller, dead-man alert <45 min |
-
-### 🛡️ Rules
-
-- API-first where deterministic; Navigator only for UI-only/account/profile work.
-- No flip without MITYA verifier ≠ builder, Blackbox record, registry row, and rollback.
-- Blackbox holds production code. GitHub holds receipts and runnable slices.
+- 🔌 **APIs & queues** — deterministic lanes first, browser only where no API exists
+- ⚡ **Edge automation** — workers, ETL, shortcuts, small pollers
+- 🧠 **Frontier models** — routed by task, cost printed next to capability
+- 🐝 **Agent swarms** — independent verification, approval gates, cost ceilings
 
 ---
 
-## 🛠️ How I build
+## 🛠️ How I Build
 
-- Source systems and data contracts first. Demos last.
-- Observability, evaluation, and failure modes designed in — not bolted on.
-- Human approval where money, safety, or a customer commitment is on the line.
-- Cost printed next to capability, every time.
-- Private canonical source. Public showcase is a distilled, one-way export.
+- 📜 Source systems and data contracts first. Demos last.
+- 🔭 Observability, evaluation, failure modes designed in.
+- ✋ Human approval where money, safety, or a customer commitment is on the line.
+- 🔒 Private canonical source; public work is a distilled, one-way export.
 
 ---
 
-## 🧭 How I got here
+## 🧭 How I Got Here
 
-I started close to physical operations.
+I started close to physical operations, where a bad number becomes a missed shipment — not a dashboard footnote. That pulled me into data platforms, then AI, for the same reason.
 
-There, a bad number becomes a missed shipment — not a dashboard footnote.
-
-That pulled me into data platforms. Then into AI, for the same reason.
-
-The useful question is never “can the model answer?”
-
-It is “can an operator trust this at 2 a.m.?”
+The useful question is never “can the model answer?” It is “can an operator trust this at 2 a.m.?”
 
 ---
 
 ## 📬 Contact
 
-- [LinkedIn](https://www.linkedin.com/in/saurabhsesh)
-- [X](https://x.com/seshstack)
-- [Substack](https://saurabhseshabhattar.substack.com)
-- [Bluesky](https://bsky.app/profile/seshstack.bsky.social)
-- [Website](https://seshstack.com)
-- [Hugging Face](https://huggingface.co/seshbee)
-- [Threads](https://www.threads.com/@seshb95)
+- 💼 [LinkedIn](https://www.linkedin.com/in/saurabhsesh)
+- 🐦 [X](https://x.com/seshstack)
+- ✍️ [Substack](https://saurabhseshabhattar.substack.com)
+- 🦋 [Bluesky](https://bsky.app/profile/seshstack.bsky.social)
+- 🌐 [Website](https://seshstack.com)
+- 🤗 [Hugging Face](https://huggingface.co/seshbee)
+- 🧵 [Threads](https://www.threads.com/@seshb95)
