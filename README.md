@@ -6,6 +6,18 @@ A supply chain is a sensing problem before it is a planning problem. Late, dirty
 
 I build that sensing layer everywhere: data platforms, coordinating agents, simulated worlds, a personal inference grid — so the operator at 2 a.m. works from truth, not a dashboard.
 
+## 🧭 What I do
+
+Systems that survive real operators: late data, shifting constraints, 2 a.m. decisions.
+
+- 📦 **Supply-chain systems** — demand, inventory, orders, shipments, exceptions
+- 🗄️ **Enterprise data platforms** — contracts, pipelines, lineage, cost
+- 🤖 **Applied AI** — the model is one part of the system, never the whole answer
+- 📡 **Signals & telemetry** — freshness, quality, drift, latency, cost
+- 🌍 **Simulated worlds** — synthetic environments that stress-test agents and policies
+- 🧠 **Personal inference grid** — context, memory, model routing for one operator
+- 🎨 **Taste curation** — profiles that guide what is kept, surfaced, made
+
 ---
 
 ## 🚢 Fork-ready tools
@@ -36,17 +48,6 @@ How the repos are kept: [AUDIT.md](AUDIT.md).
 
 ---
 
-## 🧭 What I do
-
-Systems that survive real operators: late data, shifting constraints, 2 a.m. decisions.
-
-- 📦 **Supply-chain systems** — demand, inventory, orders, shipments, exceptions
-- 🗄️ **Enterprise data platforms** — contracts, pipelines, lineage, cost
-- 🤖 **Applied AI** — the model is one part of the system, never the whole answer
-- 📡 **Signals & telemetry** — freshness, quality, drift, latency, cost
-- 🌍 **Simulated worlds** — synthetic environments that stress-test agents and policies
-- 🧠 **Personal inference grid** — context, memory, model routing for one operator
-- 🎨 **Taste curation** — profiles that guide what is kept, surfaced, made
 
 ---
 
