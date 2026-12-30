@@ -1,0 +1,9 @@
+{
+  "package": "observability-shelf-update",
+  "source": "private-canonical",
+  "destination": "public-showcase",
+  "direction": "one-way",
+  "synthetic_examples_only": true,
+  "scanner_findings": 0,
+  "human_review": "required-before-publish"
+}
