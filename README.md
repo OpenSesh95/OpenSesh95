@@ -6,6 +6,8 @@ A supply chain is a sensing problem before it is a planning problem. Late, dirty
 
 I build that sensing layer everywhere: data platforms, coordinating agents, simulated worlds, a personal inference grid — so the operator at 2 a.m. works from truth, not a dashboard.
 
+---
+
 ## 🧭 What I do
 
 Systems that survive real operators: late data, shifting constraints, 2 a.m. decisions.
@@ -45,8 +47,6 @@ Small, tested tools you can fork and run today. Each repo has a quick start, CI,
 - 🚧 [matrix-offline-screen](https://github.com/OpenSesh95/matrix-offline-screen) — one-file maintenance screen plus a dry-run route switch
 
 How the repos are kept: [AUDIT.md](AUDIT.md).
-
----
 
 
 ---
