@@ -8,6 +8,34 @@ I build that sensing layer everywhere: data platforms, coordinating agents, simu
 
 ---
 
+## 🚢 Fork-ready tools
+
+Small, tested tools you can fork and run today. Each repo has a quick start, CI, a security policy and a changelog.
+
+**🤖 Agents and AI calls**
+- 🚦 [gated-dispatch](https://github.com/OpenSesh95/gated-dispatch) — check every model call, get a human yes, record the cost
+- 🕸️ [gated-dispatch-langgraph](https://github.com/OpenSesh95/gated-dispatch-langgraph) — the same gated loop as a LangGraph state machine
+- 🚌 [coordination-bus](https://github.com/OpenSesh95/coordination-bus) — metadata-only event bus for agent fleets, with a secret screen and replay
+- 🧑‍⚖️ [critic-harness](https://github.com/OpenSesh95/critic-harness) — score finished runs: computed facts, schema-checked judgment, versioned reports
+- 🧠 [memory-discipline](https://github.com/OpenSesh95/memory-discipline) — every write to file-backed memory is retrieved, decided and committed
+
+**⚙️ Ops and automation**
+- 💾 [restic-runner](https://github.com/OpenSesh95/restic-runner) — print-first restic backups with named sets and a plain verdict
+- 🧾 [ledger-emit](https://github.com/OpenSesh95/ledger-emit) — last-step log for scheduled jobs; a missed run shows as MISSING
+- 🔌 [local-ipc](https://github.com/OpenSesh95/local-ipc) — authenticated local process messaging, no daemon
+- 🗂️ [drive-janitor](https://github.com/OpenSesh95/drive-janitor) — consent-first Google Drive cleanup; dry-run by default, cannot delete
+- 🍪 [session-canary](https://github.com/OpenSesh95/session-canary) — read-only check that signed-in browser sessions are still alive
+
+**🖥️ Screens and signals**
+- 📊 [sanitized-ticker](https://github.com/OpenSesh95/sanitized-ticker) — publish counters from a private stream without the stream
+- 📋 [owner-board](https://github.com/OpenSesh95/owner-board) — terminal board for what's owed to you
+- 🖥️ [terminal-consoles](https://github.com/OpenSesh95/terminal-consoles) — plain terminal screens fed by small snapshot producers
+- 🚧 [matrix-offline-screen](https://github.com/OpenSesh95/matrix-offline-screen) — one-file maintenance screen plus a dry-run route switch
+
+How the repos are kept: [AUDIT.md](AUDIT.md).
+
+---
+
 ## 🧭 What I do
 
 Systems that survive real operators: late data, shifting constraints, 2 a.m. decisions.
